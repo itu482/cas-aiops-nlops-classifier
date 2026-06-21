@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+prometheus-client
+pytest
+pytest-asyncio
